@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZipRPA — Record. Run. Release with confidence.</title>
+<meta name="description" content="Web RPA and end-to-end test automation that QA teams trust. Record browser interactions, schedule runs, catch regressions, and ship releases with evidence you can hand to any stakeholder." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/tokens.css" />
+<link rel="stylesheet" href="styles/components.css" />
+<link rel="stylesheet" href="styles/home.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="brand" aria-label="ZipRPA home">
+      <span class="brand__mark">Z</span>
+      ZipRPA
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a class="nav__link" href="product.html">Product</a>
+      <a class="nav__link" href="solutions.html">Solutions</a>
+      <a class="nav__link" href="developers.html">Developers</a>
+      <a class="nav__link" href="pricing.html">Pricing</a>
+      <a class="nav__link" href="company.html">Company</a>
+    </nav>
+    <div class="nav__spacer"></div>
+    <div class="nav__meta">
+      <a class="btn btn--ghost btn--sm" href="#">Sign in</a>
+      <a class="btn btn--quiet btn--sm" href="#demo">Book a demo</a>
+      <a class="btn btn--accent btn--sm" href="#trial">Start free trial</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" data-screen-label="01 Hero">
+  <div class="hero__aura"></div>
+  <div class="wrap">
+    <div class="hero__grid reveal" data-stagger>
+      <span class="pill"><span class="pill__dot"></span>Now: AI auto-fix for flaky selectors</span>
+      <h1 class="hero__headline">
+        Record. Run. <span class="underline">Release</span><br />
+        <em>with confidence.</em>
+      </h1>
+      <p class="hero__sub">
+        ZipRPA records browser interactions into durable test suites, runs them on a scheduler or in CI, and delivers evidence your whole team trusts — recordings, timelines, and audit trails in one place.
+      </p>
+      <div class="hero__ctas">
+        <a class="btn btn--accent btn--lg" href="#trial">
+          Start free trial
+          <svg class="btn__arrow" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M7.5 3.5L11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--quiet btn--lg" href="#demo">Book a demo</a>
+      </div>
+      <div class="hero__meta">
+        <span><i class="check"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1.5 4.2L3.3 5.8L6.5 2.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></i>No credit card</span>
+        <span><i class="check"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1.5 4.2L3.3 5.8L6.5 2.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></i>14‑day trial, full features</span>
+        <span><i class="check"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1.5 4.2L3.3 5.8L6.5 2.2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Import from Selenium &amp; Playwright</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- product mock -->
+  <div class="mock-wrap reveal">
+    <div class="mock__glow"></div>
+    <div class="mock browser" aria-hidden="true">
+      <div class="browser__bar">
+        <div class="browser__dots"><i></i><i></i><i></i></div>
+        <div class="browser__url"><span>app.ziprpa.com/projects/checkout/suites/regression‑web</span></div>
+        <div class="browser__actions"><i></i><i></i></div>
+      </div>
+
+      <div class="dash">
+        <!-- sidebar -->
+        <aside class="dash__side">
+          <div class="dash__workspace"><i></i><span>Acme Retail</span></div>
+          <div class="dash__navtitle">Workspace</div>
+          <div class="dash__navitem">
+            <svg class="ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M2 7l5-4 5 4v5H2z" stroke="currentColor" stroke-width="1.3"/></svg>
+            Overview
+          </div>
+          <div class="dash__navitem is-active">
+            <svg class="ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.3"/><path d="M5 7l1.5 1.5L9 6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            Test runs
+            <span class="dash__badge">128</span>
+          </div>
+          <div class="dash__navitem">
+            <svg class="ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><rect x="2" y="3" width="10" height="8" rx="1" stroke="currentColor" stroke-width="1.3"/><path d="M2 6h10" stroke="currentColor" stroke-width="1.3"/></svg>
+            Test suites
+          </div>
+          <div class="dash__navitem">
+            <svg class="ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.3"/><path d="M7 4v3l2 1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            Scheduler
+          </div>
+          <div class="dash__navitem">
+            <svg class="ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11V3M11 3v8M3 7h8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            Analytics
+          </div>
+          <div class="dash__navitem">
+            <svg class="ico" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M4 7a3 3 0 116 0 3 3 0 01-6 0z" stroke="currentColor" stroke-width="1.3"/><path d="M7 2v1M7 11v1M2 7h1M11 7h1" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
+            Integrations
+          </div>
+          <div class="dash__navtitle" style="margin-top:auto">Projects</div>
+          <div class="dash__navitem">• Checkout</div>
+          <div class="dash__navitem">• Account portal</div>
+          <div class="dash__navitem">• Partner API</div>
+        </aside>
+
+        <!-- main panel -->
+        <div class="dash__main">
+          <div class="dash__crumbs">
+            <span>Projects</span><span class="sep">/</span>
+            <span>Checkout</span><span class="sep">/</span>
+            <strong>Regression — web</strong>
+          </div>
+          <div class="dash__title">
+            <h3>Regression — web <span class="tag" style="margin-left:6px">v2.48.0</span></h3>
+            <div class="dash__pills">
+              <span class="chip chip--accent"><span class="chip__dot"></span>Run in progress</span>
+              <span class="chip"><svg width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="4" fill="none" stroke="currentColor" stroke-width="1"/><path d="M5 2.5v2.5l1.5 1" stroke="currentColor" stroke-width="1" fill="none" stroke-linecap="round"/></svg> Every 30 min</span>
+            </div>
+          </div>
+
+          <!-- stats -->
+          <div class="dash__stats">
+            <div class="dash__stat">
+              <div class="k">Pass rate 7d</div>
+              <div class="v"><span class="counter" data-counter="98.4" data-decimals="1" data-suffix="%">0%</span></div>
+              <div class="d up">↑ 1.2 vs prev week</div>
+            </div>
+            <div class="dash__stat">
+              <div class="k">Runs today</div>
+              <div class="v"><span class="counter" data-counter="412">0</span></div>
+              <div class="d">across 7 suites</div>
+            </div>
+            <div class="dash__stat">
+              <div class="k">Median duration</div>
+              <div class="v"><span class="counter" data-counter="2.7" data-decimals="1" data-suffix="m">0m</span></div>
+              <div class="d up">↑ 18% faster</div>
+            </div>
+            <div class="dash__stat">
+              <div class="k">Auto‑fixed</div>
+              <div class="v"><span class="counter" data-counter="37">0</span></div>
+              <div class="d">selectors repaired</div>
+            </div>
+          </div>
+
+          <!-- test runs table -->
+          <div class="runs">
+            <div class="runs__head">
+              <span></span>
+              <span>Test case</span>
+              <span>Timeline</span>
+              <span style="text-align:right">Duration</span>
+              <span>Started</span>
+              <span>By</span>
+            </div>
+            <div class="runs__row">
+              <span class="runs__status run"></span>
+              <span>Guest checkout → discount code</span>
+              <span class="runs__bar"><span style="width:62%; background: var(--accent)"></span></span>
+              <span class="runs__dur">1m 42s</span>
+              <span class="runs__when">just now</span>
+              <span><span class="runs__who">SM</span></span>
+            </div>
+            <div class="runs__row">
+              <span class="runs__status ok"><svg width="9" height="9" viewBox="0 0 9 9"><path d="M1.5 4.5L3.5 6.5L7.5 2.5" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Returning user → saved card</span>
+              <span class="runs__bar"><span style="width:100%; background: var(--ok)"></span></span>
+              <span class="runs__dur">2m 08s</span>
+              <span class="runs__when">3 min ago</span>
+              <span><span class="runs__who">CI</span></span>
+            </div>
+            <div class="runs__row">
+              <span class="runs__status ok"><svg width="9" height="9" viewBox="0 0 9 9"><path d="M1.5 4.5L3.5 6.5L7.5 2.5" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Apple Pay → partial refund</span>
+              <span class="runs__bar"><span style="width:100%; background: var(--ok)"></span></span>
+              <span class="runs__dur">3m 21s</span>
+              <span class="runs__when">8 min ago</span>
+              <span><span class="runs__who">CI</span></span>
+            </div>
+            <div class="runs__row">
+              <span class="runs__status warn">!</span>
+              <span>Gift card + tax edge case</span>
+              <span class="runs__bar"><span style="width:84%; background: var(--warn)"></span></span>
+              <span class="runs__dur">4m 02s</span>
+              <span class="runs__when">14 min ago</span>
+              <span><span class="runs__who">JR</span></span>
+            </div>
+            <div class="runs__row">
+              <span class="runs__status err">✕</span>
+              <span>Address validation → PO boxes</span>
+              <span class="runs__bar"><span style="width:42%; background: var(--err)"></span></span>
+              <span class="runs__dur">0m 48s</span>
+              <span class="runs__when">22 min ago</span>
+              <span><span class="runs__who">CI</span></span>
+            </div>
+            <div class="runs__row">
+              <span class="runs__status ok"><svg width="9" height="9" viewBox="0 0 9 9"><path d="M1.5 4.5L3.5 6.5L7.5 2.5" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Subscription upgrade flow</span>
+              <span class="runs__bar"><span style="width:100%; background: var(--ok)"></span></span>
+              <span class="runs__dur">2m 55s</span>
+              <span class="runs__when">31 min ago</span>
+              <span><span class="runs__who">CI</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROOF STRIP ============ -->
+<section class="section section--tight" data-screen-label="02 Proof">
+  <div class="wrap reveal">
+    <div style="text-align:center; margin-bottom: var(--s-6);">
+      <span class="eyebrow">Trusted by QA teams at</span>
+    </div>
+    <div class="logos" data-stagger>
+      <div class="logos__cell">Acme</div>
+      <div class="logos__cell">Globex</div>
+      <div class="logos__cell">Initech</div>
+      <div class="logos__cell">Umbra</div>
+      <div class="logos__cell">Hooli</div>
+      <div class="logos__cell">Vandelay</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section section--alt" data-screen-label="03 How it works">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">How it works</span>
+        <h2 class="section__title">From click<br />to confidence.</h2>
+      </div>
+      <p class="section__lede">
+        Most teams get a stable regression pack running in an afternoon. No framework to adopt, no brittle selectors to maintain by hand.
+      </p>
+    </div>
+
+    <div class="pipe reveal" data-stagger>
+      <div class="pipe__node">
+        <div class="pipe__num">01</div>
+        <div class="pipe__label">Record</div>
+        <h3 class="pipe__title">Capture a<br/>real session.</h3>
+        <p class="pipe__desc">Click through the flow. ZipRPA observes selectors, waits, and network state — then turns it into a structured test case you can edit.</p>
+      </div>
+      <div class="pipe__node">
+        <div class="pipe__num">02</div>
+        <div class="pipe__label">Organize</div>
+        <h3 class="pipe__title">Group into<br/>suites.</h3>
+        <p class="pipe__desc">Projects, suites, and tagged cases. Reuse login steps and fixtures. Branch per environment without forking test logic.</p>
+      </div>
+      <div class="pipe__node">
+        <div class="pipe__num">03</div>
+        <div class="pipe__label">Run</div>
+        <h3 class="pipe__title">Schedule or<br/>trigger in CI.</h3>
+        <p class="pipe__desc">Cron, webhooks, or gated PR checks. Parallel workers scale automatically. Auto‑fix proposes repairs the moment a selector drifts.</p>
+      </div>
+      <div class="pipe__node">
+        <div class="pipe__num">04</div>
+        <div class="pipe__label">Report</div>
+        <h3 class="pipe__title">Evidence<br/>anyone reads.</h3>
+        <p class="pipe__desc">Video, step timeline, console, network, DOM snapshot. Share a link. Tag it to a release. Hand it to audit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURE GRID ============ -->
+<section class="section" data-screen-label="04 Features">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">Product</span>
+        <h2 class="section__title">A workbench built for<br/>people who ship.</h2>
+      </div>
+      <p class="section__lede">
+        The primitives QA engineers actually need, with the composure a CTO expects. No novelty; no busywork.
+      </p>
+    </div>
+
+    <div class="features reveal" data-stagger>
+      <div class="feature feature--lg">
+        <div class="feature__head">
+          <span class="feature__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="3" fill="currentColor"/><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3"/></svg></span>
+          <span class="tag">Recorder</span>
+        </div>
+        <h3 class="feature__title">Record once.<br/>Edit like code.</h3>
+        <p class="feature__desc">A Chromium‑grade recorder captures every interaction with resilient selectors, network mocks, and smart waits. Step through the recording, annotate, and version it alongside your app.</p>
+        <div class="feature__art">
+          <div class="art-rec">
+            <span class="art-rec__dot"><i></i>REC 00:24</span>
+            <div class="art-rec__step"><span class="n">01</span><span class="a">click</span><span class="t">[data-test="add-to-cart"]</span></div>
+            <div class="art-rec__step"><span class="n">02</span><span class="a">fill</span><span class="t">#email → "ops@acme.com"</span></div>
+            <div class="art-rec__step"><span class="n">03</span><span class="a">waitFor</span><span class="t">network → /api/cart 200</span></div>
+            <div class="art-rec__step"><span class="n">04</span><span class="a">assert</span><span class="t">cart.total = $48.00</span></div>
+            <div class="art-rec__step"><span class="n">05</span><span class="a">click</span><span class="t">role=button[name="Checkout"]</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--md">
+        <div class="feature__head">
+          <span class="feature__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M8 5v3l2 1.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span>
+          <span class="tag">Scheduler</span>
+        </div>
+        <h3 class="feature__title">Runs on a<br/>calendar you trust.</h3>
+        <p class="feature__desc">Cron, interval, or event‑based triggers. See run density at a glance and isolate noisy neighbors before they cost you a release.</p>
+        <div class="feature__art">
+          <div class="art-sched">
+            <div class="art-sched__h"></div>
+            <div class="art-sched__h">M</div><div class="art-sched__h">T</div><div class="art-sched__h">W</div><div class="art-sched__h">T</div><div class="art-sched__h">F</div><div class="art-sched__h">S</div><div class="art-sched__h">S</div>
+            <!-- 5 rows of 8 (label + 7) -->
+            <div class="art-sched__h">00</div>
+            <div class="art-sched__cell l1"></div><div class="art-sched__cell l2"></div><div class="art-sched__cell l1"></div><div class="art-sched__cell l3"></div><div class="art-sched__cell l2"></div><div class="art-sched__cell"></div><div class="art-sched__cell l1"></div>
+            <div class="art-sched__h">06</div>
+            <div class="art-sched__cell l2"></div><div class="art-sched__cell l3"></div><div class="art-sched__cell l3"></div><div class="art-sched__cell l4"></div><div class="art-sched__cell l4"></div><div class="art-sched__cell l1"></div><div class="art-sched__cell"></div>
+            <div class="art-sched__h">12</div>
+            <div class="art-sched__cell l3"></div><div class="art-sched__cell l4"></div><div class="art-sched__cell l4"></div><div class="art-sched__cell l4"></div><div class="art-sched__cell l4"></div><div class="art-sched__cell l2"></div><div class="art-sched__cell l1"></div>
+            <div class="art-sched__h">18</div>
+            <div class="art-sched__cell l2"></div><div class="art-sched__cell l3"></div><div class="art-sched__cell l3"></div><div class="art-sched__cell l3"></div><div class="art-sched__cell l2"></div><div class="art-sched__cell l1"></div><div class="art-sched__cell"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--sm" style="grid-column: span 4">
+        <div class="feature__head">
+          <span class="feature__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2l1.8 3.6L14 6.2l-3 2.9.7 4.1L8 11.4l-3.7 1.9.7-4.1-3-2.9 4.2-.6L8 2z" fill="currentColor"/></svg></span>
+          <span class="tag">AI accelerator</span>
+        </div>
+        <h3 class="feature__title">Auto‑fix beats<br/>maintenance.</h3>
+        <p class="feature__desc">When a selector drifts, AI proposes the repair with a diff. You approve. The suite keeps running.</p>
+        <div class="feature__art">
+          <div class="art-ai">
+            <div class="line-err">→ click("[data-id='btn-submit-v2']")</div>
+            <div class="line-ok">→ click("[data-test='checkout-submit']") <span class="label">Auto‑fix</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--sm" style="grid-column: span 4">
+        <div class="feature__head">
+          <span class="feature__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 6l5-3 5 3-5 3-5-3z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/><path d="M3 10l5 3 5-3" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span>
+          <span class="tag">CI / CD</span>
+        </div>
+        <h3 class="feature__title">Block the merge.<br/>Not the team.</h3>
+        <p class="feature__desc">GitHub, GitLab, Bitbucket. Webhooks, client APIs, artifacts. Gated checks that never flake.</p>
+        <div class="feature__art">
+          <div class="art-ci">
+            <div class="art-ci__row"><span class="ico">✓</span><span class="name">unit / build</span><span class="st ok">passed · 1m 12s</span></div>
+            <div class="art-ci__row"><span class="ico">✓</span><span class="name">ziprpa / regression</span><span class="st ok">passed · 2m 48s</span></div>
+            <div class="art-ci__row"><span class="ico">✓</span><span class="name">ziprpa / smoke</span><span class="st ok">passed · 38s</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="feature feature--sm" style="grid-column: span 4">
+        <div class="feature__head">
+          <span class="feature__icon"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="9" rx="1.2" stroke="currentColor" stroke-width="1.3"/><circle cx="8" cy="7.5" r="1.8" fill="currentColor"/><path d="M6 7.5l.6-.4L8 7.5l1.4-.4L10 7.5" stroke="currentColor" stroke-width="0"/></svg></span>
+          <span class="tag">Evidence</span>
+        </div>
+        <h3 class="feature__title">Proof you can<br/>hand to anyone.</h3>
+        <p class="feature__desc">Recordings, console, network, DOM snapshot per step. Share a link. Attach to audit.</p>
+        <div class="feature__art">
+          <div class="art-ev">
+            <div class="art-ev__play"><svg width="11" height="11" viewBox="0 0 11 11"><path d="M3 2l6 3.5L3 9V2z" fill="currentColor"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INTEGRATIONS ============ -->
+<section class="section section--alt" data-screen-label="05 Integrations">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">Integrations</span>
+        <h2 class="section__title">Fits the toolchain<br/>you already have.</h2>
+      </div>
+      <p class="section__lede">
+        GitHub Actions, Jenkins, Slack, Jira, Datadog, Okta, and more. Client APIs and webhooks for the rest. Your stack, instrumented.
+      </p>
+    </div>
+    <div class="integ-wall reveal" data-stagger>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 1.5a6.5 6.5 0 00-2.1 12.7c.3.1.4-.1.4-.3v-1.1c-1.8.4-2.2-.8-2.2-.8-.3-.8-.8-1-.8-1-.6-.4 0-.4 0-.4.7.1 1 .7 1 .7.6 1 1.6.7 2 .6 0-.5.3-.8.5-1-1.4-.2-2.9-.7-2.9-3.2 0-.7.3-1.3.7-1.7-.1-.2-.3-.9.1-1.9 0 0 .6-.2 1.9.6a6.5 6.5 0 013.5 0c1.3-.8 1.9-.6 1.9-.6.4 1 .1 1.7 0 1.9.5.4.7 1 .7 1.7 0 2.5-1.5 3-2.9 3.2.3.2.5.7.5 1.4v2c0 .2.1.4.5.3A6.5 6.5 0 008 1.5z" fill="currentColor"/></svg></div>GitHub</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 8l6-6 6 6-6 6-6-6z" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></div>GitLab</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><rect x="3" y="3" width="4" height="4" fill="currentColor"/><rect x="9" y="3" width="4" height="4" fill="currentColor" opacity="0.6"/><rect x="3" y="9" width="4" height="4" fill="currentColor" opacity="0.6"/><rect x="9" y="9" width="4" height="4" fill="currentColor" opacity="0.3"/></svg></div>Jenkins</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3" fill="none"/><path d="M5 8h6M8 5v6" stroke="currentColor" stroke-width="1.3"/></svg></div>Jira</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><circle cx="5" cy="5" r="2" fill="currentColor"/><circle cx="11" cy="5" r="2" fill="currentColor"/><circle cx="5" cy="11" r="2" fill="currentColor"/><circle cx="11" cy="11" r="2" fill="currentColor"/></svg></div>Slack</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M2 11l4-5 3 4 5-7" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Datadog</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 2a4 4 0 00-4 4v2H3v6h10V8h-1V6a4 4 0 00-4-4zm-2.5 4a2.5 2.5 0 015 0v2h-5V6z" fill="currentColor"/></svg></div>Okta</div>
+      <div class="integ"><div class="integ__ico"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M8 2v5l4 2" stroke="currentColor" stroke-width="1.3" fill="none" stroke-linecap="round"/><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3" fill="none"/></svg></div>PagerDuty</div>
+    </div>
+
+    <div style="text-align:center; margin-top: var(--s-6);" class="reveal">
+      <a class="btn btn--quiet" href="developers.html">See all integrations <svg class="btn__arrow" width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 7h8M7.5 3.5L11 7l-3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIAL ============ -->
+<section class="section section--tight" data-screen-label="06 Testimonial">
+  <div class="wrap reveal">
+    <div class="quote">
+      <span class="quote__mark">“</span>
+      <p class="quote__text">We moved our release regression from three days of manual QA to a 14‑minute automated gate — with video evidence attached to every ticket. The calm is the product.</p>
+      <div class="quote__who">
+        <span class="av"></span>
+        <span><strong style="color:var(--ink)">Priya R.</strong> · Head of QA · Acme Retail (placeholder)</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECURITY ============ -->
+<section class="section section--alt" data-screen-label="07 Security">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">Trust &amp; security</span>
+        <h2 class="section__title">Built for the<br/>release review.</h2>
+      </div>
+      <p class="section__lede">
+        Security practices aligned with enterprise expectations. Role‑based access, audit logs, encrypted secrets, and a tenant model designed for multi‑company and partner‑managed QA.
+      </p>
+    </div>
+
+    <div class="security reveal" data-stagger>
+      <div class="security__list">
+        <div class="security__item">
+          <span class="ico"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2l5 2v4c0 3-2.5 5-5 6-2.5-1-5-3-5-6V4l5-2z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span>
+          <div>
+            <h4>SSO &amp; SCIM ready</h4>
+            <p>SAML 2.0 and OIDC; SCIM user provisioning. Map groups to roles without a support ticket.</p>
+          </div>
+        </div>
+        <div class="security__item">
+          <span class="ico"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="3" y="7" width="10" height="7" rx="1.2" stroke="currentColor" stroke-width="1.3"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2" stroke="currentColor" stroke-width="1.3"/></svg></span>
+          <div>
+            <h4>Encrypted secrets</h4>
+            <p>Per‑environment vaults. Secrets never leave the vault or appear in logs, recordings, or diffs.</p>
+          </div>
+        </div>
+        <div class="security__item">
+          <span class="ico"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 4h10M3 8h10M3 12h6" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg></span>
+          <div>
+            <h4>Audit logs</h4>
+            <p>Immutable event stream of every action — who ran what, when, from where, and with which config.</p>
+          </div>
+        </div>
+        <div class="security__item">
+          <span class="ico"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.3"/><path d="M5 8h6M8 5v6" stroke="currentColor" stroke-width="1.3"/></svg></span>
+          <div>
+            <h4>Tenanted by design</h4>
+            <p>Multi‑company and partner‑managed workspaces with admin surfaces that keep data boundaries clean.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="security__visual" aria-hidden="true">
+        <svg class="security__shield" viewBox="0 0 120 120" fill="none">
+          <path d="M60 8l44 18v28c0 26-22 44-44 58-22-14-44-32-44-58V26L60 8z" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.5"/>
+          <path d="M60 8l44 18v28c0 26-22 44-44 58-22-14-44-32-44-58V26L60 8z" fill="var(--accent-soft)"/>
+          <path d="M42 60l12 12 24-28" stroke="var(--accent)" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="security__audit">
+          <div><span class="t">[14:02:18]</span> <span class="a">run.start</span> suite=<span class="u">checkout/regression</span></div>
+          <div><span class="t">[14:02:19]</span> <span class="a">auth.saml</span> user=<span class="u">p.raja@acme.com</span></div>
+          <div><span class="t">[14:04:06]</span> <span class="a">secret.read</span> key=<span class="u">STRIPE_TEST</span></div>
+          <div><span class="t">[14:05:11]</span> <span class="a">run.end</span> status=<span class="u">passed</span> dur=173s</div>
+          <div><span class="t">[14:05:12]</span> <span class="a">artifact.seal</span> sha256=<span class="u">9f3a…</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING TEASER ============ -->
+<section class="section" data-screen-label="08 Pricing teaser">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">Pricing</span>
+        <h2 class="section__title">Simple to start.<br/>Scales with the suite.</h2>
+      </div>
+      <p class="section__lede">
+        Usage measured by parallel workers and monthly runs — not seats. Invite the whole QA team for free.
+      </p>
+    </div>
+
+    <div class="pricing reveal" data-stagger>
+      <div class="tier">
+        <div class="tier__name">Starter</div>
+        <div>
+          <div class="tier__price">$0<span class="per">/ forever</span></div>
+          <p class="tier__desc">For solo QA engineers and weekend regression packs.</p>
+        </div>
+        <ul class="tier__list">
+          <li>1 project, 1 parallel worker</li>
+          <li>500 runs / month</li>
+          <li>Recorder, suites, scheduler</li>
+          <li>Community support</li>
+        </ul>
+        <a class="btn btn--quiet" href="#trial">Get started</a>
+      </div>
+
+      <div class="tier tier--featured">
+        <div class="tier__name">Team</div>
+        <div>
+          <div class="tier__price">$49<span class="per">/ worker · mo</span></div>
+          <p class="tier__desc">For product teams running regression gates on every release.</p>
+        </div>
+        <ul class="tier__list">
+          <li>Unlimited projects &amp; seats</li>
+          <li>Parallel workers, AI auto‑fix</li>
+          <li>CI / CD, Slack, Jira</li>
+          <li>Evidence retention · 90 days</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn btn--accent" href="#trial">Start free trial</a>
+      </div>
+
+      <div class="tier">
+        <div class="tier__name">Enterprise</div>
+        <div>
+          <div class="tier__price">Let's talk<span class="per"></span></div>
+          <p class="tier__desc">For platform teams, regulated industries, and partner‑managed QA.</p>
+        </div>
+        <ul class="tier__list">
+          <li>SSO / SCIM, audit export</li>
+          <li>Multi‑tenant admin surfaces</li>
+          <li>Custom evidence retention</li>
+          <li>Private cloud option</li>
+          <li>Dedicated success engineer</li>
+        </ul>
+        <a class="btn btn--quiet" href="#demo">Book a demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section section--tight" data-screen-label="09 FAQ">
+  <div class="wrap">
+    <div class="section__head reveal" style="grid-template-columns: 1fr; text-align:center; justify-items: center;">
+      <div>
+        <span class="eyebrow">Questions</span>
+        <h2 class="section__title">Quick answers.</h2>
+      </div>
+    </div>
+    <div class="faq reveal">
+      <div class="faq__item">
+        <button class="faq__q">How is this different from Selenium or Playwright?<span class="faq__icon"></span></button>
+        <div class="faq__a"><p>ZipRPA is a managed workbench. Recording, suites, scheduling, evidence, and CI integration are part of the product — not something you glue together. Import existing Playwright tests on day one; let auto‑fix handle the maintenance you were dreading.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Will AI auto‑fix change my tests without me noticing?<span class="faq__icon"></span></button>
+        <div class="faq__a"><p>Never. Auto‑fix proposes a diff. A human approves. Every accepted repair is versioned and tied to the release it shipped with.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Can we run self‑hosted or in a private cloud?<span class="faq__icon"></span></button>
+        <div class="faq__a"><p>Yes — on Enterprise. We support dedicated and BYO‑cloud installations, including air‑gapped runners for regulated environments.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">What happens to flaky tests?<span class="faq__icon"></span></button>
+        <div class="faq__a"><p>Flaky tests are quarantined automatically and surfaced in a dedicated triage view. You'll see a flake score per case and a recommended action — fix, retry budget, or retire.</p></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Do you support multi‑company / partner‑managed QA?<span class="faq__icon"></span></button>
+        <div class="faq__a"><p>Yes. Workspaces are tenanted by design, with partner admin surfaces that keep data boundaries clean while giving agencies and shared services teams one pane of glass.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="section section--tight" data-screen-label="10 CTA">
+  <div class="wrap reveal">
+    <div class="cta-banner">
+      <div>
+        <h2>Ship the regression. Keep the weekend.</h2>
+        <p>Start a free trial — no credit card, no call with sales. Import your Playwright suite and run green in an afternoon.</p>
+      </div>
+      <div class="cta-banner__ctas">
+        <a class="btn btn--primary btn--lg" href="#trial">Start free trial</a>
+        <a class="btn btn--ghost btn--lg" href="#demo">Book a demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__col">
+        <a href="index.html" class="brand"><span class="brand__mark">Z</span>ZipRPA</a>
+        <p class="footer__tag">Web RPA &amp; end‑to‑end test automation for teams who don't want to fight their tools to ship.</p>
+      </div>
+      <div class="footer__col">
+        <h4>Product</h4>
+        <a href="product.html">Recorder</a>
+        <a href="product.html">Scheduler</a>
+        <a href="product.html">AI accelerator</a>
+        <a href="product.html">Evidence</a>
+        <a href="pricing.html">Pricing</a>
+      </div>
+      <div class="footer__col">
+        <h4>Solutions</h4>
+        <a href="solutions.html">CI reliability</a>
+        <a href="solutions.html">Release confidence</a>
+        <a href="solutions.html">Partner‑managed QA</a>
+        <a href="solutions.html">Regulated industries</a>
+      </div>
+      <div class="footer__col">
+        <h4>Developers</h4>
+        <a href="developers.html">Client API</a>
+        <a href="developers.html">Webhooks</a>
+        <a href="developers.html">CI integrations</a>
+        <a href="developers.html">Changelog</a>
+      </div>
+      <div class="footer__col">
+        <h4>Company</h4>
+        <a href="company.html">About</a>
+        <a href="company.html">Contact</a>
+        <a href="company.html">Careers</a>
+        <a href="company.html">Security</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 ZipRPA, Inc. · All rights reserved.</span>
+      <span>Status: <span style="color: var(--ok)">● All systems nominal</span></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Tweaks panel (hidden until toolbar toggle) -->
+<aside id="tweaks" class="tweaks" aria-label="Design tweaks"></aside>
+
+<script src="js/site.js"></script>
+</body>
+</html>

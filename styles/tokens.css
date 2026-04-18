@@ -1,0 +1,198 @@
+/* ZipRPA — design tokens */
+:root {
+  /* Base surfaces */
+  --bg: #F6F4EE;        /* warm off-white */
+  --bg-2: #EFEBE1;      /* section alt */
+  --bg-3: #E7E2D5;      /* well / inset */
+  --ink: #0B0B0E;       /* near-black */
+  --ink-2: #2A2A31;     /* secondary */
+  --ink-3: #5A5A63;     /* tertiary / meta */
+  --ink-4: #8A8A93;     /* disabled / hint */
+  --rule: rgba(11,11,14,0.10);
+  --rule-2: rgba(11,11,14,0.06);
+
+  /* Accent — electric blue (default) */
+  --accent: oklch(62% 0.22 258);
+  --accent-ink: #fff;
+  --accent-soft: oklch(62% 0.22 258 / 0.10);
+  --accent-line: oklch(62% 0.22 258 / 0.35);
+
+  /* Semantic */
+  --ok: oklch(68% 0.14 150);
+  --warn: oklch(78% 0.14 75);
+  --err: oklch(62% 0.20 25);
+
+  /* Type */
+  --f-display: "Instrument Serif", "Source Serif Pro", Georgia, serif;
+  --f-ui: "Inter Tight", Inter, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --f-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Scale — comfortable */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+  --s-10: 128px;
+
+  /* Radii */
+  --r-1: 4px;
+  --r-2: 8px;
+  --r-3: 12px;
+  --r-4: 16px;
+  --r-5: 20px;
+  --r-full: 999px;
+
+  /* Shadows — subtle, layered */
+  --shadow-1: 0 1px 0 rgba(11,11,14,0.04), 0 1px 2px rgba(11,11,14,0.04);
+  --shadow-2: 0 2px 4px rgba(11,11,14,0.04), 0 8px 20px rgba(11,11,14,0.06);
+  --shadow-3: 0 8px 24px rgba(11,11,14,0.08), 0 24px 60px rgba(11,11,14,0.10);
+  --shadow-glass: 0 1px 0 rgba(255,255,255,0.6) inset, 0 20px 40px rgba(11,11,14,0.10), 0 60px 120px rgba(11,11,14,0.12);
+
+  /* Easing */
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-settle: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-fast: 180ms;
+  --dur-med: 280ms;
+  --dur-slow: 420ms;
+
+  /* Layout */
+  --maxw: 1200px;
+  --nav-h: 64px;
+}
+
+/* Dark mode variant (toggle via data-theme="dark") */
+[data-theme="dark"] {
+  --bg: #0B0B0E;
+  --bg-2: #111116;
+  --bg-3: #17171E;
+  --ink: #F6F4EE;
+  --ink-2: #D6D3CA;
+  --ink-3: #9A9790;
+  --ink-4: #6A6862;
+  --rule: rgba(246,244,238,0.10);
+  --rule-2: rgba(246,244,238,0.06);
+  --shadow-glass: 0 1px 0 rgba(255,255,255,0.06) inset, 0 20px 40px rgba(0,0,0,0.5), 0 60px 120px rgba(0,0,0,0.6);
+}
+
+/* Accent swap (toggle via data-accent) */
+[data-accent="violet"] {
+  --accent: oklch(62% 0.22 290);
+  --accent-soft: oklch(62% 0.22 290 / 0.10);
+  --accent-line: oklch(62% 0.22 290 / 0.35);
+}
+[data-accent="teal"] {
+  --accent: oklch(68% 0.14 190);
+  --accent-soft: oklch(68% 0.14 190 / 0.10);
+  --accent-line: oklch(68% 0.14 190 / 0.35);
+}
+[data-accent="lime"] {
+  --accent: oklch(88% 0.22 125);
+  --accent-ink: #0B0B0E;
+  --accent-soft: oklch(88% 0.22 125 / 0.14);
+  --accent-line: oklch(88% 0.22 125 / 0.45);
+}
+
+/* Density compact */
+[data-density="compact"] {
+  --s-5: 20px;
+  --s-6: 28px;
+  --s-7: 40px;
+  --s-8: 56px;
+  --s-9: 80px;
+  --s-10: 104px;
+}
+
+/* Reset + base */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--f-ui);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-feature-settings: "ss01", "cv11";
+}
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; padding: 0; }
+img, svg { display: block; max-width: 100%; }
+input, textarea, select { font: inherit; color: inherit; }
+
+/* Type scale */
+.display {
+  font-family: var(--f-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 0.98;
+}
+.eyebrow {
+  font-family: var(--f-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--ink-3);
+}
+.mono { font-family: var(--f-mono); }
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Scrollbar — discreet */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--rule); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--ink-4); }
+
+/* Motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Utility */
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 var(--s-5); }
+.stack { display: flex; flex-direction: column; }
+.row { display: flex; align-items: center; }
+.grow { flex: 1; }
+.hidden { display: none !important; }
+
+/* Reveal on scroll — only activates when JS adds .reveal-ready to <html> */
+.reveal-ready .reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 640ms var(--ease-settle), transform 640ms var(--ease-settle);
+  will-change: opacity, transform;
+}
+.reveal { opacity: 1; transform: none; }
+.reveal-ready .reveal.is-in { opacity: 1; transform: none; }
+.reveal-ready .reveal[data-stagger] > * {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 520ms var(--ease-settle), transform 520ms var(--ease-settle);
+}
+.reveal-ready .reveal.is-in[data-stagger] > * { opacity: 1; transform: none; }
+.reveal.is-in[data-stagger] > *:nth-child(1) { transition-delay: 0ms; }
+.reveal.is-in[data-stagger] > *:nth-child(2) { transition-delay: 40ms; }
+.reveal.is-in[data-stagger] > *:nth-child(3) { transition-delay: 80ms; }
+.reveal.is-in[data-stagger] > *:nth-child(4) { transition-delay: 120ms; }
+.reveal.is-in[data-stagger] > *:nth-child(5) { transition-delay: 160ms; }
+.reveal.is-in[data-stagger] > *:nth-child(6) { transition-delay: 200ms; }
+.reveal.is-in[data-stagger] > *:nth-child(7) { transition-delay: 240ms; }
+.reveal.is-in[data-stagger] > *:nth-child(8) { transition-delay: 280ms; }

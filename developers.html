@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZipRPA — Developers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/tokens.css" />
+<link rel="stylesheet" href="styles/components.css" />
+<link rel="stylesheet" href="styles/home.css" />
+<link rel="stylesheet" href="styles/pages.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark">Z</span>ZipRPA</a>
+    <nav class="nav__links"><a class="nav__link" href="product.html">Product</a><a class="nav__link" href="solutions.html">Solutions</a><a class="nav__link" href="developers.html" aria-current="page">Developers</a><a class="nav__link" href="pricing.html">Pricing</a><a class="nav__link" href="company.html">Company</a></nav>
+    <div class="nav__spacer"></div>
+    <div class="nav__meta"><a class="btn btn--ghost btn--sm" href="#">Sign in</a><a class="btn btn--quiet btn--sm" href="#demo">Book a demo</a><a class="btn btn--accent btn--sm" href="#trial">Start free trial</a></div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero" data-screen-label="01 Hero">
+  <div class="hero__aura"></div>
+  <div class="wrap reveal" data-stagger>
+    <span class="pill"><span class="pill__dot"></span>For developers</span>
+    <h1>Automate the<br/>automation.</h1>
+    <p>Client APIs, webhooks, CI hooks, artifact signing. Everything you need to wire ZipRPA into the rest of your stack — without the glue code you'd otherwise write.</p>
+    <div class="hero__ctas" style="justify-content:center; margin-top: var(--s-5);">
+      <a class="btn btn--accent btn--lg" href="#">Read the docs</a>
+      <a class="btn btn--quiet btn--lg" href="#">Get an API key</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-screen-label="02 Code">
+  <div class="wrap">
+    <div class="dev-grid reveal" data-stagger>
+      <div>
+        <span class="eyebrow">Client API</span>
+        <h2 style="font-family: var(--f-display); font-size: 44px; letter-spacing: -0.02em; line-height: 1; margin: 8px 0 16px;">Start a run.<br/>Watch it stream.</h2>
+        <p style="color: var(--ink-3); max-width: 48ch; line-height: 1.55;">The official client is available in TypeScript, Python, and Go. Trigger runs, subscribe to step events, and pull artifacts — all with a stable, versioned SDK.</p>
+        <div style="margin-top: var(--s-5); display:flex; gap: var(--s-2); flex-wrap: wrap;">
+          <span class="tag">@ziprpa/client v4</span><span class="tag">ziprpa-py</span><span class="tag">ziprpa-go</span>
+        </div>
+      </div>
+      <div>
+        <div class="code-card">
+<span class="c">// start and stream a run</span>
+<span class="k">import</span> { Ziprpa } <span class="k">from</span> <span class="s">"@ziprpa/client"</span>;
+
+<span class="k">const</span> z = <span class="k">new</span> <span class="fn">Ziprpa</span>({ token: process.env.ZIPRPA_TOKEN });
+
+<span class="k">const</span> run = <span class="k">await</span> z.runs.<span class="fn">start</span>({
+  project: <span class="s">"checkout"</span>,
+  suite:   <span class="s">"regression-web"</span>,
+  env:     <span class="s">"staging"</span>,
+  tag:     <span class="s">"release-2.48.0"</span>,
+});
+
+<span class="k">for await</span> (<span class="k">const</span> event <span class="k">of</span> z.runs.<span class="fn">stream</span>(run.id)) {
+  <span class="k">if</span> (event.type === <span class="s">"step.failed"</span>) {
+    console.<span class="fn">error</span>(event.step.name, event.step.diff);
+  }
+}
+
+<span class="k">const</span> evidence = <span class="k">await</span> z.runs.<span class="fn">evidence</span>(run.id);
+<span class="c">// → { video, network, console, dom, manifest }</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" data-screen-label="03 Webhooks">
+  <div class="wrap">
+    <div class="dev-grid reveal" data-stagger>
+      <div class="code-card">
+<span class="c">// signed webhook payload</span>
+{
+  <span class="s">"event"</span>: <span class="s">"run.completed"</span>,
+  <span class="s">"run"</span>: {
+    <span class="s">"id"</span>: <span class="s">"run_9f3a2c"</span>,
+    <span class="s">"suite"</span>: <span class="s">"regression-web"</span>,
+    <span class="s">"status"</span>: <span class="s">"passed"</span>,
+    <span class="s">"duration_ms"</span>: <span class="k">173241</span>,
+    <span class="s">"release_tag"</span>: <span class="s">"v2.48.0"</span>
+  },
+  <span class="s">"evidence"</span>: {
+    <span class="s">"video"</span>:    <span class="s">"https://cdn.ziprpa.com/r/9f3a2c/video.mp4"</span>,
+    <span class="s">"manifest"</span>: <span class="s">"https://cdn.ziprpa.com/r/9f3a2c/manifest.sig"</span>
+  },
+  <span class="s">"signature"</span>: <span class="s">"sha256=b7e4a2…"</span>
+}
+        </div>
+      <div>
+        <span class="eyebrow">Webhooks</span>
+        <h2 style="font-family: var(--f-display); font-size: 44px; letter-spacing: -0.02em; line-height: 1; margin: 8px 0 16px;">Events you can<br/>route anywhere.</h2>
+        <p style="color: var(--ink-3); max-width: 48ch; line-height: 1.55;">Every run, step, and release emits signed JSON. Wire it to Slack, PagerDuty, or your own orchestrator. We'll keep the schema stable — promise.</p>
+        <ul class="module__list" style="margin-top: var(--s-5);">
+          <li><code>run.started</code> · <code>run.completed</code> · <code>run.cancelled</code></li>
+          <li><code>step.failed</code> · <code>step.autofixed</code> · <code>step.flaky</code></li>
+          <li><code>release.bundled</code> · <code>release.signed</code></li>
+          <li>HMAC SHA‑256 signatures, replay protection</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" data-screen-label="04 CI integrations">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div><span class="eyebrow">CI / CD</span><h2 class="section__title">First‑party integrations<br/>for every runner.</h2></div>
+      <p class="section__lede">Drop‑in actions, orbs, and plugins. Gate merges, post evidence back to PRs, and attach runs to release artifacts automatically.</p>
+    </div>
+    <div class="integ-wall reveal" data-stagger>
+      <div class="integ"><div class="integ__ico">GH</div>GitHub Actions</div>
+      <div class="integ"><div class="integ__ico">GL</div>GitLab CI</div>
+      <div class="integ"><div class="integ__ico">CC</div>CircleCI</div>
+      <div class="integ"><div class="integ__ico">BB</div>Bitbucket</div>
+      <div class="integ"><div class="integ__ico">AZ</div>Azure DevOps</div>
+      <div class="integ"><div class="integ__ico">JE</div>Jenkins</div>
+      <div class="integ"><div class="integ__ico">TC</div>TeamCity</div>
+      <div class="integ"><div class="integ__ico">BK</div>Buildkite</div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__col"><a href="index.html" class="brand"><span class="brand__mark">Z</span>ZipRPA</a><p class="footer__tag">Web RPA &amp; end‑to‑end test automation.</p></div>
+      <div class="footer__col"><h4>Product</h4><a href="product.html">Recorder</a><a href="pricing.html">Pricing</a></div>
+      <div class="footer__col"><h4>Solutions</h4><a href="solutions.html">CI reliability</a></div>
+      <div class="footer__col"><h4>Developers</h4><a href="developers.html">Client API</a><a href="developers.html">Webhooks</a></div>
+      <div class="footer__col"><h4>Company</h4><a href="company.html">About</a></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 ZipRPA, Inc.</span><span>Status: <span style="color: var(--ok)">● All systems nominal</span></span></div>
+  </div>
+</footer>
+
+<aside id="tweaks" class="tweaks"></aside>
+<script src="js/site.js"></script>
+</body>
+</html>

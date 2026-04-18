@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ZipRPA — Solutions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/tokens.css" />
+<link rel="stylesheet" href="styles/components.css" />
+<link rel="stylesheet" href="styles/home.css" />
+<link rel="stylesheet" href="styles/pages.css" />
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav__inner">
+    <a href="index.html" class="brand"><span class="brand__mark">Z</span>ZipRPA</a>
+    <nav class="nav__links"><a class="nav__link" href="product.html">Product</a><a class="nav__link" href="solutions.html" aria-current="page">Solutions</a><a class="nav__link" href="developers.html">Developers</a><a class="nav__link" href="pricing.html">Pricing</a><a class="nav__link" href="company.html">Company</a></nav>
+    <div class="nav__spacer"></div>
+    <div class="nav__meta"><a class="btn btn--ghost btn--sm" href="#">Sign in</a><a class="btn btn--quiet btn--sm" href="#demo">Book a demo</a><a class="btn btn--accent btn--sm" href="#trial">Start free trial</a></div>
+  </div>
+</header>
+
+<main>
+
+<section class="page-hero" data-screen-label="01 Hero">
+  <div class="hero__aura"></div>
+  <div class="wrap reveal" data-stagger>
+    <span class="pill"><span class="pill__dot"></span>Solutions</span>
+    <h1>Built for the moment<br/>a release is on the line.</h1>
+    <p>ZipRPA adapts to how your team works today — whether you're gating merges, tightening release windows, or running QA on behalf of dozens of partners.</p>
+  </div>
+</section>
+
+<section class="section" data-screen-label="02 Use cases">
+  <div class="wrap">
+    <div class="solutions reveal" data-stagger>
+      <div class="card" style="display:flex; flex-direction:column; gap: var(--s-4); min-height: 380px;">
+        <div style="width:36px; height:36px; border-radius:10px; background: var(--accent-soft); color: var(--accent); display:grid; place-items:center;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M3 10h4l2-6 2 12 2-6h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 style="font-family: var(--f-display); font-size: 32px; letter-spacing: -0.02em; margin: 0; line-height: 1;">CI reliability</h3>
+        <p style="color: var(--ink-3); margin: 0; font-size: 14.5px; line-height:1.55;">Block regressions before merge without blocking the team. Flake quarantine, retry budgets, and fast‑failing smoke packs that finish while the coffee's still hot.</p>
+        <ul class="module__list" style="margin-top: auto;">
+          <li>Gated checks that never flake</li>
+          <li>Per‑team flake scores</li>
+          <li>PR comment with evidence</li>
+        </ul>
+      </div>
+
+      <div class="card" style="display:flex; flex-direction:column; gap: var(--s-4); min-height: 380px;">
+        <div style="width:36px; height:36px; border-radius:10px; background: var(--accent-soft); color: var(--accent); display:grid; place-items:center;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M4 16l5-10 2 4 4-8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3 style="font-family: var(--f-display); font-size: 32px; letter-spacing: -0.02em; margin: 0; line-height: 1;">Release confidence</h3>
+        <p style="color: var(--ink-3); margin: 0; font-size: 14.5px; line-height:1.55;">Ship with a signed evidence bundle. Every release gets a reviewable manifest — test runs, artifacts, and sign‑offs, in one immutable package.</p>
+        <ul class="module__list" style="margin-top: auto;">
+          <li>Release manifests, signed</li>
+          <li>Stakeholder‑readable evidence</li>
+          <li>Change‑set annotations</li>
+        </ul>
+      </div>
+
+      <div class="card" style="display:flex; flex-direction:column; gap: var(--s-4); min-height: 380px;">
+        <div style="width:36px; height:36px; border-radius:10px; background: var(--accent-soft); color: var(--accent); display:grid; place-items:center;">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="6" cy="6" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="14" cy="6" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="10" cy="14" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 7.5l1.5 4.5M12.5 7.5l-1.5 4.5" stroke="currentColor" stroke-width="1.3"/></svg>
+        </div>
+        <h3 style="font-family: var(--f-display); font-size: 32px; letter-spacing: -0.02em; margin: 0; line-height: 1;">Partner‑managed QA</h3>
+        <p style="color: var(--ink-3); margin: 0; font-size: 14.5px; line-height:1.55;">Run QA for dozens of clients from one pane of glass. Tenanted workspaces, per‑client evidence retention, and partner admin surfaces that keep data boundaries clean.</p>
+        <ul class="module__list" style="margin-top: auto;">
+          <li>Multi‑tenant workspaces</li>
+          <li>Partner admin surfaces</li>
+          <li>Per‑client retention &amp; branding</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" data-screen-label="03 Metrics">
+  <div class="wrap">
+    <div class="section__head reveal">
+      <div>
+        <span class="eyebrow">By the numbers</span>
+        <h2 class="section__title">Calmer releases,<br/>measurably.</h2>
+      </div>
+      <p class="section__lede">Results from customer cohorts over the first 90 days of adoption. Placeholders pending live case studies.</p>
+    </div>
+    <div class="dash__stats reveal" data-stagger style="grid-template-columns: repeat(4, 1fr);">
+      <div class="dash__stat"><div class="k">Regression time</div><div class="v">−<span class="counter" data-counter="78" data-suffix="%">0%</span></div><div class="d">vs manual QA</div></div>
+      <div class="dash__stat"><div class="k">Escaped defects</div><div class="v">−<span class="counter" data-counter="62" data-suffix="%">0%</span></div><div class="d">quarter over quarter</div></div>
+      <div class="dash__stat"><div class="k">Flake rate</div><div class="v"><span class="counter" data-counter="0.4" data-decimals="1" data-suffix="%">0%</span></div><div class="d">p95 across suites</div></div>
+      <div class="dash__stat"><div class="k">Time to adopt</div><div class="v"><span class="counter" data-counter="1" data-suffix=" day">0 day</span></div><div class="d">median first green run</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tight" data-screen-label="04 CTA">
+  <div class="wrap reveal">
+    <div class="cta-banner">
+      <div><h2>Your release loop, calm.</h2><p>Tell us what shipping looks like today. We'll show you where ZipRPA plugs in — typically in under an hour.</p></div>
+      <div class="cta-banner__ctas"><a class="btn btn--primary btn--lg" href="#demo">Book a demo</a><a class="btn btn--ghost btn--lg" href="#trial">Start free trial</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid">
+      <div class="footer__col"><a href="index.html" class="brand"><span class="brand__mark">Z</span>ZipRPA</a><p class="footer__tag">Web RPA &amp; end‑to‑end test automation for teams who don't want to fight their tools to ship.</p></div>
+      <div class="footer__col"><h4>Product</h4><a href="product.html">Recorder</a><a href="product.html">Scheduler</a><a href="pricing.html">Pricing</a></div>
+      <div class="footer__col"><h4>Solutions</h4><a href="solutions.html">CI reliability</a><a href="solutions.html">Release confidence</a><a href="solutions.html">Partner‑managed QA</a></div>
+      <div class="footer__col"><h4>Developers</h4><a href="developers.html">Client API</a><a href="developers.html">Webhooks</a></div>
+      <div class="footer__col"><h4>Company</h4><a href="company.html">About</a><a href="company.html">Contact</a></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 ZipRPA, Inc.</span><span>Status: <span style="color: var(--ok)">● All systems nominal</span></span></div>
+  </div>
+</footer>
+
+<aside id="tweaks" class="tweaks"></aside>
+<script src="js/site.js"></script>
+</body>
+</html>
